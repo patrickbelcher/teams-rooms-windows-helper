@@ -1,0 +1,7 @@
+# Keep customer artwork out of the repo: only the placeholder text files in MTR Backgrounds are committed.
+MTR Backgrounds/**/*.jpg
+MTR Backgrounds/**/*.jpeg
+MTR Backgrounds/**/*.png
+MTR Backgrounds/**/*.JPG
+MTR Backgrounds/**/*.JPEG
+MTR Backgrounds/**/*.PNG
